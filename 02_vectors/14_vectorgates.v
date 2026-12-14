@@ -10,6 +10,9 @@ module top_module(
     output [5:0] out_not
 );
 
+    assign out_or_bitwise = a | b;
+    assign out_or_logical = a || b;
+    assign out_not = {~a, ~b};
     // TODO: viet code cua ban o day
 
 endmodule

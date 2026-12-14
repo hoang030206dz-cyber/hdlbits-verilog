@@ -3,6 +3,6 @@
 
 module top_module( input in, output out );
 
-    // TODO: viet code cua ban o day
+   assign out = in; // TODO: viet code cua ban o day
 
 endmodule

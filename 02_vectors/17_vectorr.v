@@ -6,6 +6,6 @@ module top_module(
     output [7:0] out
 );
 
-    // TODO: viet code cua ban o day
+   assign out = {in[0], in[1], in[2], in[3], in[4], in[5], in[6], in[7]}; // TODO: viet code cua ban o day
 
 endmodule

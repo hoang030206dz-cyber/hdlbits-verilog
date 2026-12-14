@@ -9,6 +9,7 @@ module top_module (
     output wire o0
 );
 
-    // TODO: viet code cua ban o day
+   assign outv = vec;
+   assign {o2,01,o0} = vec; // TODO: viet code cua ban o day
 
 endmodule

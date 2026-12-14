@@ -8,6 +8,9 @@ module top_module(
     output out_xor
 );
 
-    // TODO: viet code cua ban o day
+     assign out_and = &in;
+    assign out_or  = |in;
+    assign out_xor = ^in;
+// TODO: viet code cua ban o day
 
 endmodule

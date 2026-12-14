@@ -8,6 +8,7 @@ module top_module(
     output wire [7:0] out_lo
 );
 
-    // TODO: viet code cua ban o day
+   out_hi = [15:8] in;
+   out_lo = [7:0] in; // TODO: viet code cua ban o day
 
 endmodule

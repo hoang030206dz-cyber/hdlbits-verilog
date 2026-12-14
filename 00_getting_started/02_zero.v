@@ -3,6 +3,6 @@
 
 module top_module( output zero );
 
-    // TODO: viet code cua ban o day
+   assign zero = 0; // TODO: viet code cua ban o day
 
 endmodule
